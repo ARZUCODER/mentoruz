@@ -1,0 +1,293 @@
+
+import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import '../../../../core/theme/app_colors.dart';
+import '../../../../data/datasources/exercise_data.dart';
+
+class LeaderboardScreen extends StatefulWidget {
+  const LeaderboardScreen({super.key});
+
+  @override
+  State<LeaderboardScreen> createState() => _LeaderboardScreenState();
+}
+
+class _LeaderboardScreenState extends State<LeaderboardScreen> {
+  bool _showAll = false;
+  String _myExerciseName = "";
+  bool _isLoading = true;
+
+  // YANGILANGAN KATTA RO'YXAT
+  final List<Map<String, dynamic>> _allUsers = [
+    // Yuqori natijalar (Top 3 ga da'vogarlar)
+    {"name": "Azizbek", "mins": 210, "exercise": "Planka"},
+    {"name": "Davron", "mins": 200, "exercise": "Yugurish"},
+    {"name": "Malika", "mins": 195, "exercise": "Yugurish"},
+    {"name": "Sardor", "mins": 180, "exercise": "Turnik"},
+    {"name": "Javohir", "mins": 175, "exercise": "Turnik"},
+    {"name": "Jasur", "mins": 150, "exercise": "O'tirib turish"}, // O'tirib turish (1)
+
+    // O'rta natijalar
+    {"name": "Madina", "mins": 130, "exercise": "Planka"},
+    {"name": "Bobur", "mins": 125, "exercise": "Planka"},
+    {"name": "Farrux", "mins": 115, "exercise": "Planka"},
+    {"name": "Sevara", "mins": 110, "exercise": "O'tirib turish"}, // O'tirib turish (2)
+    {"name": "Zarina", "mins": 90, "exercise": "Yugurish"},
+    {"name": "Komil", "mins": 85, "exercise": "Planka"},
+    {"name": "Shahlo", "mins": 80, "exercise": "O'tirib turish"}, // O'tirib turish (3)
+
+    // Pastki ro'yxat uchun qo'shimcha odamlar (Ayniqsa 'O'tirib turish' uchun)
+    {"name": "Bilol", "mins": 75, "exercise": "O'tirib turish"}, // Listga tushadi
+    {"name": "Guli", "mins": 70, "exercise": "O'tirib turish"},  // Listga tushadi
+    {"name": "Otabek", "mins": 65, "exercise": "O'tirib turish"}, // Listga tushadi
+    {"name": "Laylo", "mins": 60, "exercise": "Planka"},
+    {"name": "Sanjar", "mins": 55, "exercise": "Yugurish"},
+    {"name": "Nigora", "mins": 50, "exercise": "O'tirib turish"}, // Listga tushadi
+    {"name": "Alisher", "mins": 45, "exercise": "Turnik"},
+    {"name": "Dildora", "mins": 40, "exercise": "O'tirib turish"}, // Listga tushadi
+    {"name": "Botir", "mins": 35, "exercise": "O'tirib turish"}, // Listga tushadi
+  ];
+
+  @override
+  void initState() {
+    super.initState();
+    _loadMyExercise();
+  }
+
+  Future<void> _loadMyExercise() async {
+    final prefs = await SharedPreferences.getInstance();
+    final exerciseId = prefs.getString('selected_exercise_id');
+
+    if (exerciseId != null) {
+      if (exerciseId == '1') _myExerciseName = "O'tirib turish";
+      else if (exerciseId == '2') _myExerciseName = "Planka";
+      else if (exerciseId == '3') _myExerciseName = "Yugurish";
+      else if (exerciseId == '4') _myExerciseName = "Turnik";
+      else {
+        final exercise = ExerciseData.exercises.firstWhere(
+              (e) => e['id'] == exerciseId,
+          orElse: () => {'title': ''},
+        );
+        _myExerciseName = exercise['title'];
+      }
+    }
+
+    setState(() {
+      _isLoading = false;
+      if (_myExerciseName.isEmpty) {
+        _showAll = true;
+      }
+    });
+  }
+
+  List<Map<String, dynamic>> _getProcessedList() {
+    List<Map<String, dynamic>> filtered;
+
+    if (_showAll) {
+      filtered = List.from(_allUsers);
+    } else {
+      filtered = _allUsers.where((user) => user['exercise'] == _myExerciseName).toList();
+    }
+
+    filtered.sort((a, b) => b['mins'].compareTo(a['mins']));
+
+    return filtered;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final currentList = _getProcessedList();
+
+    List<Map<String, dynamic>> top3 = [];
+    List<Map<String, dynamic>> restList = [];
+
+    if (currentList.length >= 3) {
+      top3 = currentList.sublist(0, 3);
+      restList = currentList.sublist(3);
+    } else {
+      top3 = currentList;
+      restList = [];
+    }
+
+    return Scaffold(
+      appBar: AppBar(title: const Text("Liderlar Reytingi")),
+      body: _isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(16.0),
+            child: Container(
+              height: 50,
+              decoration: BoxDecoration(
+                color: Colors.grey.shade200,
+                borderRadius: BorderRadius.circular(25),
+              ),
+              child: Row(
+                children: [
+                  Expanded(child: _buildFilterBtn("Mening mashqim", !_showAll)),
+                  Expanded(child: _buildFilterBtn("Barchasi", _showAll)),
+                ],
+              ),
+            ),
+          ),
+
+          if (!_showAll && _myExerciseName.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Text(
+                "$_myExerciseName bo'yicha yetakchilar",
+                style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.primaryBlue),
+              ),
+            ),
+
+          if (currentList.isEmpty)
+            const Expanded(child: Center(child: Text("Hozircha ma'lumot yo'q"))),
+
+          // PODIUM
+          if (top3.isNotEmpty) ...[
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 20),
+              child: SizedBox(
+                height: 180,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    if (top3.length >= 2)
+                      _buildPodiumPlace(top3[1], 2, const Color(0xFFC0C0C0), 130),
+
+                    if (top3.isNotEmpty)
+                      _buildPodiumPlace(top3[0], 1, const Color(0xFFFFD700), 160),
+
+                    if (top3.length >= 3)
+                      _buildPodiumPlace(top3[2], 3, const Color(0xFFCD7F32), 130),
+                  ],
+                ),
+              ),
+            ),
+
+            Container(
+              height: 20,
+              margin: const EdgeInsets.symmetric(horizontal: 40),
+              decoration: BoxDecoration(
+                color: AppColors.primaryBlue.withOpacity(0.1),
+                borderRadius: const BorderRadius.vertical(top: Radius.circular(10)),
+              ),
+            ),
+          ],
+
+          // LIST VIEW (Qolganlar)
+          Expanded(
+            child: ListView.builder(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              itemCount: restList.length,
+              itemBuilder: (context, index) {
+                final user = restList[index];
+                final rank = top3.length + index + 1;
+
+                return Card(
+                  elevation: 2,
+                  margin: const EdgeInsets.only(bottom: 10),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  child: ListTile(
+                    leading: CircleAvatar(
+                      backgroundColor: Colors.grey.shade100,
+                      child: Text(
+                        "$rank",
+                        style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.black54),
+                      ),
+                    ),
+                    title: Text(user['name'], style: const TextStyle(fontWeight: FontWeight.bold)),
+                    subtitle: Text("Mashq: ${user['exercise']}"),
+                    trailing: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                      decoration: BoxDecoration(
+                        color: AppColors.primaryBlue.withOpacity(0.1),
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: Text(
+                        "${user['mins']} daq",
+                        style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.primaryBlue),
+                      ),
+                    ),
+                  ),
+                );
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildFilterBtn(String text, bool isActive) {
+    return GestureDetector(
+      onTap: () => setState(() => _showAll = text == "Barchasi"),
+      child: Container(
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: isActive ? AppColors.primaryBlue : Colors.transparent,
+          borderRadius: BorderRadius.circular(25),
+        ),
+        child: Text(
+          text,
+          style: TextStyle(
+            color: isActive ? Colors.white : Colors.grey,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildPodiumPlace(Map<String, dynamic> user, int rank, Color color, double height) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 8),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.end,
+        children: [
+          Icon(Icons.emoji_events, color: color, size: rank == 1 ? 35 : 28),
+          const SizedBox(height: 5),
+          Container(
+            width: rank == 1 ? 70 : 55,
+            height: rank == 1 ? 70 : 55,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: Colors.white,
+              border: Border.all(color: color, width: 3),
+              boxShadow: [BoxShadow(color: color.withOpacity(0.3), blurRadius: 10)],
+            ),
+            child: Center(
+              child: Text(
+                user['name'][0],
+                style: TextStyle(
+                    fontSize: rank == 1 ? 28 : 20,
+                    fontWeight: FontWeight.bold,
+                    color: AppColors.primaryBlueDark
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+              user['name'],
+              style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: rank == 1 ? 16 : 14
+              )
+          ),
+          Container(
+            margin: const EdgeInsets.only(top: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+            decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(8)),
+            child: Text(
+                "${user['mins']} daq",
+                style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.bold)
+            ),
+          ),
+          const SizedBox(height: 5),
+        ],
+      ),
+    );
+  }
+}

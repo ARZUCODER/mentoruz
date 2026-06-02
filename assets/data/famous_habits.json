@@ -1,0 +1,605 @@
+[
+  {
+    "name": "Mariya Kyuri",
+    "role": "Fizik va kimyogar",
+    "years": "1867 – 1934",
+    "bio": "Radioaktivlik va radioaktiv elementlar sohasida ilmiy izlanishlari bilan jahon fanini rivojlantirgan, ikki marta Nobel mukofoti laureati.",
+    "habitTitle": "Tabiatda dam olish",
+    "habitDescription": "Uzoq soatlar davomida izlanishlar olib borishdan keyin piyoda sayr qilish va tabiatda dam olish orqali ruhiy va aqliy barqarorlikni saqlagan.",
+    "imageUrl": "assets/images/mariecurie.png"
+  },
+  {
+    "name": "Charlz Darvin",
+    "role": "Naturalist va biolog",
+    "years": "1809 – 1882",
+    "bio": "Evolyutsiya nazariyasini ishlab chiqqan buyuk olim.",
+    "habitTitle": "45 daqiqalik sayr",
+    "habitDescription": "Har kuni 45 daqiqa yurish, tabiatni kuzatish va fikr yuritishga xizmat qilgan. Bu sayrlar yangi g'oyalar paydo bo'lishini ta'minlagan.",
+    "imageUrl": "assets/images/charles.png"
+  },
+  {
+    "name": "Isaak Nyuton",
+    "role": "Fizik va matematik",
+    "years": "1643 – 1727",
+    "bio": "Butun hayotini chuqur aqliy faoliyatga bag'ishlagan buyuk olim, klassik fizika asoschisi.",
+    "habitTitle": "Piyoda sayr va tabiat",
+    "habitDescription": "Uzoq soatlardan keyin piyoda sayrlar qilib, havo va tabiat bilan muloqot orqali ruhiy charchoqni yengib, fikrlarini toza saqlagan.",
+    "imageUrl": "assets/images/nyuto.png"
+  },
+  {
+    "name": "Hans Kristian Ersted",
+    "role": "Fizik va kimyogar",
+    "years": "1777 – 1851",
+    "bio": "Elektromagnitizmni kashf etgan daniyalik olim.",
+    "habitTitle": "Tabiat va kuzatuv",
+    "habitDescription": "Tabiatda ko'p vaqt o'tkazish va eksperimentlarni kuzatuv bilan uyg'unlashtirish uning aqliy faolligini oshirgan.",
+    "imageUrl": "assets/images/han.png"
+  },
+  {
+    "name": "Robert Kox",
+    "role": "Mikrobiolog",
+    "years": "1843 – 1910",
+    "bio": "Mikrobiologiya sohasidagi kashfiyotlari, xususan sil kasalligi qo'zg'atuvchisini aniqlagani bilan mashhur.",
+    "habitTitle": "Tozalik va gigiyena",
+    "habitDescription": "Tozalik va gigiyenaga qat'iy rioya qilishni asosiy sog'lom odat sifatida qabul qilgan, bu uning ilmiy ishlarida aniqlikni ta'minlagan.",
+    "imageUrl": "assets/images/rober.png"
+  },
+  {
+    "name": "Galileo Galiley",
+    "role": "Astronom va fizik",
+    "years": "1564 – 1642",
+    "bio": "Astronomiya va fizika sohasida inqilobiy o'zgarishlar qilgan italyan olimi.",
+    "habitTitle": "Doimiy kuzatuv va sayr",
+    "habitDescription": "Tabiat qonunlarini doimiy kuzatuv va tajribalar orqali o'rgangan. Piyoda sayr aqliy faolligini saqlashga yordam bergan.",
+    "imageUrl": "assets/images/galile.png"
+  },
+  {
+    "name": "Robert Oppengeymer",
+    "role": "Nazariy fizik",
+    "years": "1904 – 1967",
+    "bio": "\"Manxetten\" loyihasi rahbari, atom bombasining yaratilishida ishtirok etgan olim.",
+    "habitTitle": "Tog'li hududlarda sayr",
+    "habitDescription": "Tabiat bilan muloqot va tog'li hududlarda sayr qilish aqliy zo'riqishni kamaytirish va fikrlarini yangilash uchun asosiy odat bo'lgan.",
+    "imageUrl": "assets/images/oppenheime.png"
+  },
+  {
+    "name": "Liza Maytner",
+    "role": "Fizik olima",
+    "years": "1878 – 1968",
+    "bio": "Yadro bo'linishi kashfiyotida katta hissa qo'shgan avstriyalik-shved fizigi.",
+    "habitTitle": "Uzoq piyoda sayrlar",
+    "habitDescription": "Uzoq piyoda sayrlarni yaxshi ko'rgan, tabiat qo'ynida yurish ruhiy xotirjamlikni ta'minlab, murakkab muammolar ustida fikr yuritishga yordam bergan.",
+    "imageUrl": "assets/images/lis.png"
+  },
+  {
+    "name": "Abdulla Avloniy",
+    "role": "Ma'rifatparvar va pedagog",
+    "years": "1874 – 1934",
+    "bio": "Jadidchilik harakati namoyandasi, yangi usul maktablari asoschisi.",
+    "habitTitle": "Jismoniy mashq va intizom",
+    "habitDescription": "Muntazam jismoniy mashq, tartib-intizom va bilim tarqatishni sog'lomlikning asosiy omili sifatida e'tirof etgan.",
+    "imageUrl": "assets/images/abdulla_avloni.png"
+  },
+  {
+    "name": "Abdulla Qodiriy",
+    "role": "Yozuvchi",
+    "years": "1894 – 1938",
+    "bio": "O'zbek romanchiligi asoschisi, buyuk adib va jadidchi.",
+    "habitTitle": "Mutolaa va fikrlash",
+    "habitDescription": "Ijodiy va ilmiy faoliyatida mutolaa va fikrlashni doimiy odatga aylantirgan, bu aqliy barqarorligini saqlagan.",
+    "imageUrl": "assets/images/abdulla_qodiri.png"
+  },
+  {
+    "name": "Ernest Rezerford",
+    "role": "Fizik",
+    "years": "1871 – 1937",
+    "bio": "Yadro fizikasining otasi, Nobel mukofoti laureati.",
+    "habitTitle": "Golf va bog'dorchilik",
+    "habitDescription": "Tashqi faoliyatni yaxshi ko'rgan, golf va bog'dorchilik bilan shug'ullanish uning jismoniy faolligini saqlab turishga yordam bergan.",
+    "imageUrl": "assets/images/Ernest_Rezerfor.png"
+  },
+  {
+    "name": "Lui Paster",
+    "role": "Mikrobiolog va kimyogar",
+    "years": "1822 – 1895",
+    "bio": "Vaksina va pasterizatsiya usullarini joriy etgan fransuz olimi.",
+    "habitTitle": "Intizom va gigiyena",
+    "habitDescription": "Qat'iy intizom, gigiyena qoidalari va muntazam harakatni muhim sanagan, bu uning ilmiy va jismoniy sog'lomligini mustahkamlagan.",
+    "imageUrl": "assets/images/Lui_Paste.png"
+  },
+  {
+    "name": "Jeyms Klerk Maksvell",
+    "role": "Fizik va matematik",
+    "years": "1831 – 1879",
+    "bio": "Elektromagnit maydon nazariyasini yaratgan shotlandiyalik olim.",
+    "habitTitle": "Qishloq hayoti va mehnat",
+    "habitDescription": "Qishloq hayotini yaxshi ko'rgan, jismoniy mehnat va tabiatda harakat uning aqliy va ruhiy sog'lomligini saqlab turgan.",
+    "imageUrl": "assets/images/Jeyms_Klerk_Maksvel.png"
+  },
+  {
+    "name": "Abu Ali ibn Sino",
+    "role": "Faylasuf va tabib",
+    "years": "980 – 1037",
+    "bio": "Tibbiyot va falsafa sohasida buyuk ishlarni amalga oshirgan qomusiy olim.",
+    "habitTitle": "Parhez va jismoniy harakat",
+    "habitDescription": "Parhez, jismoniy harakat va ruhiy xotirjamlikni asosiy sog'lom odatlaridan biri sifatida qo'llab, ilmiy izlanishlarini yuqori samara bilan olib borgan.",
+    "imageUrl": "assets/images/Abu_Ali_ibn_Sin.png"
+  },
+  {
+    "name": "Al-Xorazmiy",
+    "role": "Matematik va astronom",
+    "years": "780 – 850",
+    "bio": "Algebra fanining asoschisi, buyuk o'zbek olimi.",
+    "habitTitle": "Bilimga sadoqat",
+    "habitDescription": "Hayot tarzi aqliy mehnat va tadqiqotlarga bag'ishlangan bo'lib, bilimga sadoqat va fikrlash intizomi uning ma'naviy sog'lomligini ta'minlagan.",
+    "imageUrl": "assets/images/Al-Xorazmi.png"
+  },
+  {
+    "name": "Abu Nasr Forobiy",
+    "role": "Faylasuf va musiqashunos",
+    "years": "870 – 950",
+    "bio": "\"Ikkinchi muallim\" (Arastu'dan keyin) deb atalgan buyuk mutafakkir.",
+    "habitTitle": "Musiqa va kam ovqatlanish",
+    "habitDescription": "Hayot tarzi zohidona bo'lib, kam ovqatlanish va musiqa orqali ruhiy hamda aqliy sog'lomlikka e'tibor berishga asoslangan.",
+    "imageUrl": "assets/images/Abu_Nasr_Forobi.png"
+  },
+  {
+    "name": "Al-Kindiy",
+    "role": "Faylasuf va matematik",
+    "years": "801 – 873",
+    "bio": "Birinchi yirik islom faylasufi sifatida tanilgan.",
+    "habitTitle": "Aqliy mashqlar",
+    "habitDescription": "Aqliy mashqlar va tafakkurni inson salomatligining asosiy qismi deb bilgan va turli sohalarni birlashtirishga intilgan.",
+    "imageUrl": "assets/images/Al-Kindi.png"
+  },
+  {
+    "name": "Aflotun (Platon)",
+    "role": "Yunon faylasufi",
+    "years": "mil. avv. 428 – 348",
+    "bio": "Afinada tug'ilgan qadimgi yunon faylasufi, Akademiya asoschisi.",
+    "habitTitle": "Gimnastika va aqliy tarbiya",
+    "habitDescription": "Aqliy va jismoniy tarbiyaning uyg'unligiga e'tibor bergan, gimnastika va mashqlarni sog'lomlikning ajralmas qismi deb hisoblagan.",
+    "imageUrl": "assets/images/Aflotun_Plato.png"
+  },
+  {
+    "name": "Arximed",
+    "role": "Olim va muhandis",
+    "years": "mil. avv. 287 – 212",
+    "bio": "Mexanika va gidrostatika qonunlarini ochgan yunon olimi.",
+    "habitTitle": "Doimiy fikrlash",
+    "habitDescription": "Muammolarni hal qilishda doimiy fikrlash va tabiatni kuzatish uning asosiy \"sog'lom odati\" bo'lgan.",
+    "imageUrl": "assets/images/Arxime.png"
+  },
+  {
+    "name": "Albert Eynshteyn",
+    "role": "Fizik",
+    "years": "1879 – 1955",
+    "bio": "Nisbiylik nazariyasi muallifi, zamonaviy fizika asoschisi.",
+    "habitTitle": "Uyqu va sayr",
+    "habitDescription": "Fikrlash uchun tabiat qo'ynida uzoq sayr qilishni yaxshi ko'rgan. Kundalik hayotda uyqu va oddiy ovqatlanishga rioya qilgan.",
+    "imageUrl": "assets/images/Albert_Eynshtey.png"
+  },
+  {
+    "name": "Pol Dirak",
+    "role": "Fizik (Nobel laureati)",
+    "years": "1902 – 1984",
+    "bio": "Kvant mexanikasi asoschilaridan biri, matematik fikrlashga katta e'tibor bergan.",
+    "habitTitle": "Oddiylik va sayr",
+    "habitDescription": "Uning kundalik hayoti oddiy, tartibli va uzoq sayrlar bilan birlashgan.",
+    "imageUrl": "assets/images/Pol_Dira.png"
+  },
+  {
+    "name": "Richard Feynman",
+    "role": "Fizik (Nobel laureati)",
+    "years": "1918 – 1988",
+    "bio": "Kvant elektrodinamikasi bo'yicha ishlari bilan mashhur amerikalik fizik.",
+    "habitTitle": "Sayr va musiqa",
+    "habitDescription": "Kundalik bo'sh vaqtini piyoda sayr va musiqaga (bongo chalish) bag'ishlagan, bu uning ijodiy fikrlashini qo'llab-quvvatlagan.",
+    "imageUrl": "assets/images/Richard_Feynma.png"
+  },
+  {
+    "name": "Alfred Nobel",
+    "role": "Nobel mukofoti asoschisi",
+    "years": "1833 – 1896",
+    "bio": "Shvetsiyalik kimyogar, muhandis va dinamit ixtirochisi.",
+    "habitTitle": "Kitob va tartib",
+    "habitDescription": "Uning hayotida kitob o'qish, ilm-fan va qat'iy ish tartibi doimiy odat bo'lgan.",
+    "imageUrl": "assets/images/Alfred_Nobe.png"
+  },
+  {
+    "name": "Ilya Mechnikov",
+    "role": "Fiziolog va mikrobiolog",
+    "years": "1845 – 1916",
+    "bio": "Immunitet nazariyasi asoschilaridan biri, Nobel mukofoti laureati.",
+    "habitTitle": "Sog'lom parhez",
+    "habitDescription": "Tabiatda uzoq sayr qilish va qatiq mahsulotlariga asoslangan sog'lom parhez orqali uzoq umr ko'rishni targ'ib qilgan.",
+    "imageUrl": "assets/images/Ilya_Mechniko.png"
+  },
+  {
+    "name": "Mariya Gyeppert-Mayer",
+    "role": "Fizik (Nobel laureati)",
+    "years": "1906 – 1972",
+    "bio": "Yadro qobig'i modelini taklif etgan nemis-amerikalik olima.",
+    "habitTitle": "Tartibli ish jadvali",
+    "habitDescription": "O'z hayotida kundalik fikrlash, uzoq uyqu va tartibli ish jadvalini saqlashni odat qilgan.",
+    "imageUrl": "assets/images/Mariya_Gyeppert-Maye.png"
+  },
+  {
+    "name": "Maks Born",
+    "role": "Fizik (Nobel laureati)",
+    "years": "1882 – 1970",
+    "bio": "Kvant mexanikasi bo'yicha fundamental tadqiqotlar muallifi.",
+    "habitTitle": "Laboratoriya va sayr",
+    "habitDescription": "Kunduzi laboratoriyada, kechqurun esa piyoda sayr qilish va musiqani tinglash bilan mashg'ul bo'lgan.",
+    "imageUrl": "assets/images/Maks_Bor.png"
+  },
+  {
+    "name": "Gertruda B. Elion",
+    "role": "Fiziolog va farmakolog",
+    "years": "1918 – 1999",
+    "bio": "Yangi dori vositalarini yaratishdagi hissasi uchun Nobel mukofoti olgan.",
+    "habitTitle": "Sog'lom ovqatlanish",
+    "habitDescription": "O'z ilmiy faoliyatida sog'lom ovqatlanish va uyqu tartibiga qat'iy rioya qilgan.",
+    "imageUrl": "assets/images/Gertruda_B._Elio.png"
+  },
+  {
+    "name": "Luis Federiko Leluar",
+    "role": "Kimyogar (Nobel laureati)",
+    "years": "1906 – 1987",
+    "bio": "Argentinalik biokimyogar, uglevodlar metabolizmini o'rgangan.",
+    "habitTitle": "Fizik faollik",
+    "habitDescription": "Laboratoriyada uzoq vaqt ishlashiga qaramay, kundalik fizik faollik va tabiatda sayr qilishni odat qilgan.",
+    "imageUrl": "assets/images/Luis_Federiko_Lelua.png"
+  },
+  {
+    "name": "Tadeush Reyxshteyn",
+    "role": "Kimyogar (Nobel laureati)",
+    "years": "1897 – 1996",
+    "bio": "Vitamin C sintezi va buyrak usti bezlari gormonlarini o'rgangan.",
+    "habitTitle": "Sayr va parhez",
+    "habitDescription": "Uning hayotida muntazam piyoda sayr va sog'lom parhez muhim rol o'ynagan, u juda uzoq umr ko'rgan.",
+    "imageUrl": "assets/images/Tadeush_Reyxshtey.png"
+  },
+  {
+    "name": "Jon K. Polani",
+    "role": "Kimyogar (Nobel laureati)",
+    "years": "1929 – Hozir",
+    "bio": "Kimyoviy kinetika sohasidagi ishlari bilan mashhur.",
+    "habitTitle": "Tartibli hayot",
+    "habitDescription": "Uyda va laboratoriyada tartibli hayot kechirib, uzoq sayr va kitob o'qishni odat qilgan.",
+    "imageUrl": "assets/images/Jon_K._Polan.png"
+  },
+  {
+    "name": "Fransua Yakob",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1920 – 2013",
+    "bio": "Genetik nazorat mexanizmlarini o'rgangan fransuz olimi.",
+    "habitTitle": "Sayr va g'oyalar",
+    "habitDescription": "Har kuni piyoda sayr qilish va tabiatni kuzatish orqali ilmiy g'oyalarni topgan.",
+    "imageUrl": "assets/images/Fransua_Yako.png"
+  },
+  {
+    "name": "Jak Mono",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1910 – 1976",
+    "bio": "Fransuz biologi, molekulyar biologiya asoschilaridan.",
+    "habitTitle": "Sayr va fikrlash",
+    "habitDescription": "Tabiatda uzoq vaqt sayr qilish va fikrlashni odat qilgan.",
+    "imageUrl": "assets/images/Jak_Mon.png"
+  },
+  {
+    "name": "Roje Giyemen",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1924 – 2024",
+    "bio": "Neyrogormonlar bo'yicha tadqiqotlar olib borgan olim.",
+    "habitTitle": "Uyqu va mashq",
+    "habitDescription": "Uyqu va muntazam mashq orqali ruhiy va jismoniy barqarorlikni saqlagan.",
+    "imageUrl": "assets/images/Roje_Giyeme.png"
+  },
+  {
+    "name": "Endryu Shalli",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1926 – 2024",
+    "bio": "Endokrinologiya sohasida muhim kashfiyotlar qilgan.",
+    "habitTitle": "Sayr va ovqatlanish",
+    "habitDescription": "Haftasiga bir necha marta piyoda sayr qilish va sog'lom ovqatlanishni odat qilgan.",
+    "imageUrl": "assets/images/Endryu_Shall.png"
+  },
+  {
+    "name": "Sezar Milshteyn",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1927 – 2002",
+    "bio": "Monoklonal antitanalar texnologiyasini ishlab chiqqan.",
+    "habitTitle": "Tabiatda sayr",
+    "habitDescription": "Laboratoriyada uzoq ishlash bilan birga, tabiatda sayr qilish ham eng muhim odat bo'lgan.",
+    "imageUrl": "assets/images/Sezar_Milshtey.png"
+  },
+  {
+    "name": "Ervin Shryodinger",
+    "role": "Fizik (Nobel laureati)",
+    "years": "1887 – 1961",
+    "bio": "Kvant mexanikasining to'lqin nazariyasi asoschisi.",
+    "habitTitle": "Fikr, sayr va musiqa",
+    "habitDescription": "Kundalik uzoq fikrlash, tabiatda sayr va musiqa orqali aqliy faolligini saqlagan.",
+    "imageUrl": "assets/images/Ervin_Shryodinge.png"
+  },
+  {
+    "name": "Richard Roberts",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1943 – Hozir",
+    "bio": "Genlar tuzilishi bo'yicha kashfiyotlar qilgan ingliz olimi.",
+    "habitTitle": "Uyqu va tartib",
+    "habitDescription": "Uzoq uyqu, tabiatda sayr va tartibli hayot orqali ilmiy ijodini qo'llab-quvvatlagan.",
+    "imageUrl": "assets/images/Richard_Robert.png"
+  },
+  {
+    "name": "Jon Veyn",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1927 – 2004",
+    "bio": "Aspirin ta'sir mexanizmini o'rgangan ingliz farmakologi.",
+    "habitTitle": "Fizik mashqlar",
+    "habitDescription": "Uning hayotida kundalik fizik mashqlar va uzoq sayrlar odat bo'lgan.",
+    "imageUrl": "assets/images/Jon_Vey.png"
+  },
+  {
+    "name": "Rozalin Yalou",
+    "role": "Fiziolog (Nobel laureati)",
+    "years": "1921 – 2011",
+    "bio": "Radioimmunoassay usulini ishlab chiqqan tibbiyot fizigi.",
+    "habitTitle": "Sog'lom ovqatlanish",
+    "habitDescription": "Uyqu va sog'lom ovqatlanishga ahamiyat bergan va laboratoriyada uzoq vaqt ijodiy ishlagan.",
+    "imageUrl": "assets/images/Rozalin_Yalo.png"
+  },
+  {
+    "name": "Emmanuel Makron",
+    "role": "Fransiya Prezidenti",
+    "years": "1977 – Hozir",
+    "bio": "Siyosatchi, Fransiya davlat rahbari.",
+    "habitTitle": "Sport va dieta",
+    "habitDescription": "Haftasiga ikki marta boksga boradi, har kuni 30 daqiqa sport bilan shug'ullanadi. Ko'p meva va sabzavot iste'mol qiladi.",
+    "imageUrl": "assets/images/Emmanuel_Makro.png"
+  },
+  {
+    "name": "Rishi Sunak",
+    "role": "Buyuk Britaniya sobiq Bosh vaziri",
+    "years": "1980 – Hozir",
+    "bio": "Siyosatchi va iqtisodchi.",
+    "habitTitle": "Velosiped va ro'za",
+    "habitDescription": "Ertalab velosipedda yugurish va HIIT mashqlari bilan kunni boshlaydi. Vaqti-vaqti bilan ro'za tutish (intermittent fasting) usuliga amal qiladi.",
+    "imageUrl": "assets/images/Rishi_Suna.png"
+  },
+  {
+    "name": "Narendra Modi",
+    "role": "Hindiston Bosh vaziri",
+    "years": "1950 – Hozir",
+    "bio": "Hindiston davlat arbobi.",
+    "habitTitle": "Yoga va meditatsiya",
+    "habitDescription": "Har kuni ertalab yoga va meditatsiya bilan mashg'ul bo'lib, vegetarian parhezga amal qiladi. Stressni kamaytirish va diqqatni jamlash asosiy odatlari.",
+    "imageUrl": "assets/images/Narendra_Mod.png"
+  },
+  {
+    "name": "Angela Merkel",
+    "role": "Germaniya sobiq kansleri",
+    "years": "1954 – Hozir",
+    "bio": "Germaniyalik siyosatchi, fizik.",
+    "habitTitle": "Yurish va sabzavotlar",
+    "habitDescription": "Sog'lom ovqatlanishga alohida ahamiyat beradi, xom sabzi va sabzavotlar iste'mol qiladi. Uzoq yo'l yurish va fitnes uning hayotining ajralmas qismi.",
+    "imageUrl": "assets/images/Angela_Merke.png"
+  },
+  {
+    "name": "Vladimir Putin",
+    "role": "Rossiya Prezidenti",
+    "years": "1952 – Hozir",
+    "bio": "Rossiya davlat arbobi.",
+    "habitTitle": "Sport va oqsil",
+    "habitDescription": "Dzyudo, suzish va xokkey asosiy mashqlaridir. Faol turmush tarzini saqlaydi va oqsilga boy taomlarni ma'qul ko'radi.",
+    "imageUrl": "assets/images/Vladimir_Puti.png"
+  },
+  {
+    "name": "Jastin Tryudo",
+    "role": "Kanada Bosh vaziri",
+    "years": "1971 – Hozir",
+    "bio": "Kanadalik siyosatchi.",
+    "habitTitle": "Yoga va ochiq havo",
+    "habitDescription": "Yoga, yugurish va sport zalida muntazam mashg'ulotlar o'tkazadi. Oila bilan ochiq havoda dam olish, chang'i uchish uning uchun muhim.",
+    "imageUrl": "assets/images/Jastin_Tryud.png"
+  },
+  {
+    "name": "Shinzo Abe",
+    "role": "Yaponiya sobiq Bosh vaziri",
+    "years": "1954 – 2022",
+    "bio": "Yaponiyalik taniqli siyosatchi.",
+    "habitTitle": "Yengil parhez",
+    "habitDescription": "Sog'lig'ini saqlash uchun yengil, parhezli taomlar (guruch, baliq, sabzavot) iste'mol qiladi. Spirtli ichimliklardan o'zini tiygan.",
+    "imageUrl": "assets/images/Shinzo_Ab.png"
+  },
+  {
+    "name": "Si Tszinpin",
+    "role": "Xitoy Raisi",
+    "years": "1953 – Hozir",
+    "bio": "Xitoy Xalq Respublikasi rahbari.",
+    "habitTitle": "Suzish va tog'ga chiqish",
+    "habitDescription": "Muntazam ravishda suzish va tog'larga chiqish bilan mashg'ul, an'anaviy Xitoy taomlarini iste'mol qiladi.",
+    "imageUrl": "assets/images/Si_Tszinpi.png"
+  },
+  {
+    "name": "Barak Obama",
+    "role": "AQSh sobiq Prezidenti",
+    "years": "1961 – Hozir",
+    "bio": "Tinchlik bo'yicha Nobel mukofoti laureati.",
+    "habitTitle": "45 daqiqa sport",
+    "habitDescription": "Haftasiga olti kun, har kuni 45 daqiqa sport (vazn ko'tarish, kardio, basketbol) bilan shug'ullanadi. Sog'lom dieta asosiy qoidasi.",
+    "imageUrl": "assets/images/Barak_Obam.png"
+  },
+  {
+    "name": "Stiven Hoking",
+    "role": "Nazariy fizik va kosmolog",
+    "years": "1942 – 2018",
+    "bio": "Koinot sirlarini o'rgangan buyuk britaniyalik olim.",
+    "habitTitle": "Aqliy mashqlar",
+    "habitDescription": "Jismoniy imkoniyati cheklangan bo'lsa-da, har kuni soatlab matematik va fizik masalalarni tahlil qilgan. Aqliy mashqlar va fikrlash uning asosiy hayot tarzi bo'lgan.",
+    "imageUrl": "assets/images/Stiven_Hokin.png"
+  },
+  {
+    "name": "Jeyn Gudoll",
+    "role": "Etnolog va primatolog",
+    "years": "1934 – Hozir",
+    "bio": "Shimpanzelarni o'rganish bo'yicha dunyoga mashhur mutaxassis.",
+    "habitTitle": "Tabiat bilan aloqa",
+    "habitDescription": "Uzoq yurishlar va kundalik kuzatuvlar uning ruhiy va jismoniy faolligini saqlab turgan.",
+    "imageUrl": "assets/images/Jeyn_Gudol.png"
+  },
+  {
+    "name": "Jeyms Uotson",
+    "role": "Molekulyar biolog",
+    "years": "1928 – Hozir",
+    "bio": "DNK tuzilishini kashf etgan olimlardan biri, Nobel laureati.",
+    "habitTitle": "Mashq va bog'dorchilik",
+    "habitDescription": "Jismoniy mashqlar va uydagi kichik bog'dorchilik uning kundalik faoliyatining bir qismi bo'lgan.",
+    "imageUrl": "assets/images/Jeyms_Uotso.png"
+  },
+  {
+    "name": "Frensis Krik",
+    "role": "Molekulyar biolog",
+    "years": "1916 – 2004",
+    "bio": "DNK tuzilishiga oid ilmiy ishlarni olib borgan Nobel laureati.",
+    "habitTitle": "Intellektual mashqlar",
+    "habitDescription": "Sog'lom hayot tarzida uzoq yurish va intellektual mashqlarga alohida ahamiyat bergan.",
+    "imageUrl": "assets/images/Frensis_Kri.png"
+  },
+  {
+    "name": "Kreyg Venter",
+    "role": "Genetik va biotexnolog",
+    "years": "1946 – Hozir",
+    "bio": "Inson genomi loyihasi ishtirokchisi.",
+    "habitTitle": "Yurish va sport",
+    "habitDescription": "Piyoda yurish va sport mashqlari orqali ruhiy va jismoniy barqarorlikni saqlaydi.",
+    "imageUrl": "assets/images/Kreyg_Vente.png"
+  },
+  {
+    "name": "Katalin Kariko",
+    "role": "Bioximik",
+    "years": "1955 – Hozir",
+    "bio": "mRNK texnologiyasi va COVID-19 vaksinasi yaratilishiga hissa qo'shgan Nobel laureati.",
+    "habitTitle": "Yurish va tabiat",
+    "habitDescription": "Stressni kamaytirish uchun yurish va tabiatda vaqt o'tkazishni ma'qul ko'radi.",
+    "imageUrl": "assets/images/Katalin_Karik.png"
+  },
+  {
+    "name": "Jennifer Dudna",
+    "role": "Bioximik",
+    "years": "1964 – Hozir",
+    "bio": "CRISPR-Cas9 gen tahrirlash texnologiyasi asoschisi, Nobel laureati.",
+    "habitTitle": "Sport va ovqatlanish",
+    "habitDescription": "Kundalik hayotda sport bilan shug'ullanish va sog'lom ovqatlanishni odat qilib olgan.",
+    "imageUrl": "assets/images/Jennifer_Dudn.png"
+  },
+  {
+    "name": "Donna Striklend",
+    "role": "Fizik",
+    "years": "1959 – Hozir",
+    "bio": "Lazer texnologiyalari bo'yicha Nobel mukofoti laureati.",
+    "habitTitle": "Tabiatda faol vaqt",
+    "habitDescription": "Piyoda sayr va tabiatda faol vaqt o'tkazishni yoqtiradi.",
+    "imageUrl": "assets/images/Donna_Striklen.png"
+  },
+  {
+    "name": "Jorj Smut",
+    "role": "Astrofizik",
+    "years": "1945 – Hozir",
+    "bio": "Kosmologik fon radiatsiyasini o'rgangan Nobel laureati.",
+    "habitTitle": "Muntazam sport",
+    "habitDescription": "Muntazam sport va turli jismoniy mashqlar orqali kundalik energiyani saqlaydi.",
+    "imageUrl": "assets/images/Jorj_Smu.png"
+  },
+  {
+    "name": "Mey-Britt Mozer",
+    "role": "Neyrobiolog",
+    "years": "1963 – Hozir",
+    "bio": "Bosh miya hujayralarini tadqiq etgan Nobel laureati.",
+    "habitTitle": "Yurish va fitnes",
+    "habitDescription": "Uzoq yurish va fitnes mashqlarini kundalik odatga aylantirgan, bu uning fikrlash jarayonini qo'llab-quvvatlaydi.",
+    "imageUrl": "assets/images/Mey-Britt_Moze.png"
+  },
+  {
+    "name": "Beyonse",
+    "role": "Pop va R&B qo'shiqchisi",
+    "years": "1981 – Hozir",
+    "bio": "Amerikalik mashhur san'atkor.",
+    "habitTitle": "Fitnes va yoga",
+    "habitDescription": "Sahna energiyasini saqlash uchun kundalik fitnes, yoga va vokal mashqlarini bajaradi. Ko'p meva-sabzavot va oqsil iste'mol qiladi.",
+    "imageUrl": "assets/images/Beyons.png"
+  },
+  {
+    "name": "Ed Shiran",
+    "role": "Qo'shiqchi va kompozitor",
+    "years": "1991 – Hozir",
+    "bio": "Buyuk Britaniyalik mashhur musiqachi.",
+    "habitTitle": "Yurish va gitara",
+    "habitDescription": "Har kuni vokal va gitara mashqlari bilan shug'ullanadi. Uzoq turlar va sayrlarni sevib, tabiatda vaqt o'tkazadi.",
+    "imageUrl": "assets/images/Ed_Shira.png"
+  },
+  {
+    "name": "Adel",
+    "role": "Qo'shiqchi",
+    "years": "1988 – Hozir",
+    "bio": "Buyuk Britaniyalik mashhur ovoz sohibasi.",
+    "habitTitle": "Ovoz va muvozanat",
+    "habitDescription": "Ovoz parvarishi uchun muntazam mashqlar qiladi va ovqatlanishda muvozanatga ahamiyat beradi. Fitnes va piyoda yurish stressni kamaytiradi.",
+    "imageUrl": "assets/images/Ade.png"
+  },
+  {
+    "name": "Shakira",
+    "role": "Pop va latino qo'shiqchisi",
+    "years": "1977 – Hozir",
+    "bio": "Kolumbiyalik yulduz.",
+    "habitTitle": "Fitnes va raqs",
+    "habitDescription": "Fitnes, raqs va balet mashqlariga katta ahamiyat beradi. Ko'p meva, sabzavot va oqsilli taomlarni iste'mol qiladi.",
+    "imageUrl": "assets/images/Shakir.png"
+  },
+  {
+    "name": "Yo-Yo Ma",
+    "role": "Violonchelchi",
+    "years": "1955 – Hozir",
+    "bio": "Dunyoda mashhur amerikalik klassik musiqachi.",
+    "habitTitle": "Yoga va yurish",
+    "habitDescription": "Konsertlar oldidan muntazam piyoda yuradi va yoga qiladi. Bu konsentratsiya va ijodiy faollikni oshirishga yordam beradi.",
+    "imageUrl": "assets/images/Yo-Yo_M.png"
+  },
+  {
+    "name": "Lionel Messi",
+    "role": "Futbolchi",
+    "years": "1987 – Hozir",
+    "bio": "Argentinalik futbol afsonasi, ko'p karra \"Oltin to'p\" sohibi.",
+    "habitTitle": "Mashq va dieta",
+    "habitDescription": "Muntazam professional mashqlar va qat'iy dieta (oqsil, kam yog') uning yuqori energiyasini ta'minlaydi.",
+    "imageUrl": "assets/images/Lionel_Mess.png"
+  },
+  {
+    "name": "Serena Uilyams",
+    "role": "Tennischi",
+    "years": "1981 – Hozir",
+    "bio": "Amerikalik sport yulduzi.",
+    "habitTitle": "Mashq va meditatsiya",
+    "habitDescription": "Har kuni to'liq jismoniy mashqlar va texnik tayyorgarlik bilan shug'ullanadi. Ruhiy tayyorgarlik uchun meditatsiya qiladi.",
+    "imageUrl": "assets/images/Serena_Uilyam.png"
+  },
+  {
+    "name": "Cristiano Ronaldo",
+    "role": "Futbolchi",
+    "years": "1985 – Hozir",
+    "bio": "Portugaliyalik futbol yulduzi.",
+    "habitTitle": "Tartib va uyqu",
+    "habitDescription": "Kundalik yugurish, kardio, vazn ko'tarish va maxsus parhezga amal qiladi. Yaxshilab uxlashga alohida e'tibor qaratadi.",
+    "imageUrl": "assets/images/Cristiano_Ronald.png"
+  },
+  {
+    "name": "Naomi Osaka",
+    "role": "Tennischi",
+    "years": "1997 – Hozir",
+    "bio": "Yaponiyalik mahoratli sportchi.",
+    "habitTitle": "Tennis va meditatsiya",
+    "habitDescription": "Muntazam tennis mashqlari va fitnes bilan shug'ullanadi. Psixologik barqarorlik uchun meditatsiya va sog'lom ovqatlanishga rioya qiladi.",
+    "imageUrl": "assets/images/Naomi_Osak.png"
+  }
+]

@@ -1,0 +1,73 @@
+name: mentoruz
+description: A new Flutter project for healthy lifestyle monitoring.
+publish_to: 'none'
+version: 1.0.1+13
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Asosiy UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10
+  percent_indicator: ^4.2.3
+  fl_chart: ^0.68.0
+
+  # Arxitektura va Navigatsiya
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  get_it: ^7.7.0
+  go_router: ^14.2.0
+
+  # Firebase (Versiyalarni yangiladik)
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.1
+  google_sign_in: ^6.2.1
+
+  # --- MUAMMONI HAL QILADIGAN QISM ---
+  # Mobile Scanner 5+ versiyasi 16KB ni qo'llab-quvvatlaydi
+  mobile_scanner: ^6.0.0
+  qr_flutter: ^4.1.0
+
+  # Boshqa utilitlar
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+  installed_apps: ^1.5.0
+  app_usage: ^4.0.0
+  permission_handler: ^11.3.1
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+
+  # Data
+  shared_preferences: ^2.2.3
+  intl: ^0.20.2
+  google_generative_ai: ^0.4.7
+  flutter_dotenv: ^6.0.0
+  firebase_remote_config: ^5.5.0
+  http: ^1.2.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/data/
+    - assets/eye_exercises/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icons/logo.png"
+  min_sdk_android: 21
